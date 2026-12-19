@@ -1,0 +1,233 @@
+[
+  {
+    "query": "rainy-evening indie that slowly builds energy",
+    "filters": {
+      "genres_or_moods": [
+        "indie",
+        "rainy",
+        "evening"
+      ],
+      "seed_artists": [],
+      "seed_tracks": [],
+      "exclude_artists": [],
+      "era_start": null,
+      "era_end": null,
+      "target_energy": null,
+      "target_valence": null,
+      "target_danceability": null,
+      "tempo_min": null,
+      "tempo_max": null,
+      "energy_curve": "build",
+      "instrumental_only": false,
+      "novelty": "balanced",
+      "n_tracks": 25,
+      "rationale": "Rainy-evening indie with a gradual increase in energy.",
+      "violations": []
+    },
+    "tracks": [
+      "Welcome Home, Son \u2014 Radical Face",
+      "Boy with a Coin \u2014 Iron & Wine",
+      "Such Great Heights (Performed by Iron & Wine) - Remastered \u2014 The Postal Service",
+      "Re:Stacks \u2014 Bon Iver",
+      "Towers \u2014 Bon Iver",
+      "Shine \u2014 Benjamin Francis Leftwich",
+      "Heartbeats \u2014 Jos\u00e9 Gonz\u00e1lez",
+      "Old Pine \u2014 Ben Howard",
+      "Pictures \u2014 Benjamin Francis Leftwich",
+      "9 Crimes \u2014 Damien Rice",
+      "We Don't Eat \u2014 James Vincent McMorrow",
+      "Broadripple Is Burning \u2014 Margot & The Nuclear So And So's"
+    ],
+    "latency_ms": {
+      "llm": 5267.132700013462,
+      "retrieval": 50.10589997982606,
+      "total": 5318.725100019947
+    },
+    "cost_usd": 0.0005366
+  },
+  {
+    "query": "high-tempo punjabi hip hop for the gym",
+    "filters": {
+      "genres_or_moods": [
+        "Punjabi",
+        "hip hop",
+        "high-tempo",
+        "gym"
+      ],
+      "seed_artists": [],
+      "seed_tracks": [],
+      "exclude_artists": [],
+      "era_start": null,
+      "era_end": null,
+      "target_energy": 0.85,
+      "target_valence": null,
+      "target_danceability": null,
+      "tempo_min": null,
+      "tempo_max": null,
+      "energy_curve": "flat",
+      "instrumental_only": false,
+      "novelty": "balanced",
+      "n_tracks": 25,
+      "rationale": "High-energy Punjabi hip hop suited for an intense gym workout.",
+      "violations": []
+    },
+    "tracks": [
+      "Shook Ones, Pt. II \u2014 Mobb Deep",
+      "Da Rockwilder \u2014 Method Man",
+      "If I Ruled the World (Imagine That) \u2014 Nas",
+      "N.Y. State of Mind \u2014 Nas",
+      "C.R.E.A.M. \u2014 Wu-Tang Clan",
+      "Ms. Fat Booty \u2014 Mos Def",
+      "Bring The Pain \u2014 Method Man",
+      "Ambitionz Az A Ridah \u2014 2Pac",
+      "Still Not a Player (Remix) - Radio Version \u2014 Big Pun",
+      "Get By \u2014 Talib Kweli",
+      "Good Times \u2014 Styles P",
+      "The What \u2014 The Notorious B.I.G."
+    ],
+    "latency_ms": {
+      "llm": 2921.3998000486754,
+      "retrieval": 46.35469999630004,
+      "total": 2969.1550999996252
+    },
+    "cost_usd": 0.00038219999999999997
+  },
+  {
+    "query": "instrumental lo-fi for deep work, nothing with vocals",
+    "filters": {
+      "genres_or_moods": [
+        "instrumental",
+        "lo-fi",
+        "deep work"
+      ],
+      "seed_artists": [],
+      "seed_tracks": [],
+      "exclude_artists": [],
+      "era_start": null,
+      "era_end": null,
+      "target_energy": null,
+      "target_valence": null,
+      "target_danceability": null,
+      "tempo_min": null,
+      "tempo_max": null,
+      "energy_curve": "flat",
+      "instrumental_only": true,
+      "novelty": "balanced",
+      "n_tracks": 25,
+      "rationale": "Instrumental lo-fi music suited for deep, focused work with no vocals.",
+      "violations": []
+    },
+    "tracks": [
+      "Challengers \u2014 The New Pornographers",
+      "Moves \u2014 The New Pornographers",
+      "This Modern Love \u2014 Bloc Party",
+      "Maps \u2014 Yeah Yeah Yeahs",
+      "Wake Up \u2014 Arcade Fire",
+      "Ocean Breathes Salty \u2014 Modest Mouse",
+      "Over And Over Again (Lost And Found) \u2014 Clap Your Hands Say Yeah",
+      "Turn Into \u2014 Yeah Yeah Yeahs",
+      "Your Hand In Mine \u2014 Explosions In The Sky",
+      "The Skin Of My Yellow Country Teeth \u2014 Clap Your Hands Say Yeah",
+      "Australia \u2014 The Shins",
+      "Dress Up In You \u2014 God Help The Girl"
+    ],
+    "latency_ms": {
+      "llm": 1987.40630003158,
+      "retrieval": 41.34399996837601,
+      "total": 2030.234100006055
+    },
+    "cost_usd": 0.0002382
+  },
+  {
+    "query": "90s acoustic folk, deep cuts only, wind down for sleep",
+    "filters": {
+      "genres_or_moods": [
+        "acoustic",
+        "folk",
+        "sleep"
+      ],
+      "seed_artists": [],
+      "seed_tracks": [],
+      "exclude_artists": [],
+      "era_start": 1990,
+      "era_end": 1999,
+      "target_energy": null,
+      "target_valence": null,
+      "target_danceability": null,
+      "tempo_min": null,
+      "tempo_max": null,
+      "energy_curve": "wind_down",
+      "instrumental_only": false,
+      "novelty": "deep_cuts",
+      "n_tracks": 25,
+      "rationale": "A wind-down set of obscure 1990s acoustic folk tracks suited for sleep.",
+      "violations": []
+    },
+    "tracks": [
+      "Naked As We Came \u2014 Iron & Wine",
+      "Heartbeats \u2014 Jos\u00e9 Gonz\u00e1lez",
+      "Re:Stacks \u2014 Bon Iver",
+      "Such Great Heights (Performed by Iron & Wine) - Remastered \u2014 The Postal Service",
+      "White Winter Hymnal \u2014 Fleet Foxes",
+      "Old Pine \u2014 Ben Howard",
+      "To Be Alone With You \u2014 Sufjan Stevens",
+      "Youth \u2014 Daughter",
+      "Holocene \u2014 Bon Iver",
+      "Flightless Bird/American Mouth \u2014 Iron & Wine",
+      "Cherry Wine - Live \u2014 Hozier",
+      "Nothing Arrived - Live from Spotify London \u2014 Villagers"
+    ],
+    "latency_ms": {
+      "llm": 3535.397500032559,
+      "retrieval": 43.75059995800257,
+      "total": 3580.5202999617904
+    },
+    "cost_usd": 0.00045579999999999997
+  },
+  {
+    "query": "disco funk for a dinner party but skip anything by the obvious names",
+    "filters": {
+      "genres_or_moods": [
+        "disco",
+        "funk",
+        "dinner party"
+      ],
+      "seed_artists": [],
+      "seed_tracks": [],
+      "exclude_artists": [],
+      "era_start": null,
+      "era_end": null,
+      "target_energy": null,
+      "target_valence": null,
+      "target_danceability": null,
+      "tempo_min": null,
+      "tempo_max": null,
+      "energy_curve": "flat",
+      "instrumental_only": false,
+      "novelty": "deep_cuts",
+      "n_tracks": 25,
+      "rationale": "A disco-funk dinner-party mix focused on lesser-known artists and tracks rather than obvious names.",
+      "violations": []
+    },
+    "tracks": [
+      "Le Freak \u2014 CHIC",
+      "Get Down On It - Single Version \u2014 Kool & The Gang",
+      "Jungle Boogie \u2014 Kool & The Gang",
+      "Brick House \u2014 Commodores",
+      "Fire \u2014 Ohio Players",
+      "Let's Groove \u2014 Earth, Wind & Fire",
+      "He's The Greatest Dancer \u2014 Sister Sledge",
+      "Good Times \u2014 CHIC",
+      "Love Rollercoaster \u2014 Ohio Players",
+      "Get Down Tonight - 2004 Remastered Version \u2014 KC & The Sunshine Band",
+      "Pick Up The Pieces \u2014 Average White Band",
+      "Boogie Wonderland \u2014 Earth, Wind & Fire"
+    ],
+    "latency_ms": {
+      "llm": 3794.0082999994047,
+      "retrieval": 43.056099966634065,
+      "total": 3838.4749999968335
+    },
+    "cost_usd": 0.0004992
+  }
+]

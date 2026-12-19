@@ -1,0 +1,627 @@
+[
+  {
+    "id": "p01",
+    "request": "rainy-evening indie that slowly builds energy",
+    "tracks": [
+      "Golden Cassette (feat. Gold Mothers) \u2014 Deep Choir (2007)",
+      "Amber Dreams (feat. Night Pilots) \u2014 Half Static (1993)",
+      "Chrome Dreams \u2014 Deep Choir (2012)",
+      "Midnight Signal \u2014 Paper Cinema (2015)",
+      "Glass Mirage \u2014 Silver Rivers (1992)",
+      "Amber Machine (feat. Deep Circuit) \u2014 Deep Circuit (2009)",
+      "Wildflower Static \u2014 Paper Cinema (2015)",
+      "Crimson Highway \u2014 Blue Static (2009)",
+      "Marigold Highway \u2014 The Cinema (2004)",
+      "Crimson Signal (feat. Rust Cinema) \u2014 Silver Mothers (2017)",
+      "Electric Mirage \u2014 Silver Tigers (1992)",
+      "Monsoon Letters \u2014 Half Static (1995)",
+      "Crimson Silence \u2014 Deep Circuit (2009)",
+      "Velvet Ocean \u2014 The Cinema (1998)",
+      "Marigold Signal \u2014 Silver Mothers (2024)"
+    ],
+    "judge_score": 5,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p02",
+    "request": "high-tempo punjabi hip hop for the gym",
+    "tracks": [
+      "Neon Kingdom \u2014 Silver Atlas (1986)",
+      "Broken Ghost (feat. Young Cinema) \u2014 Paper Pilots (2013)",
+      "Saltwater Rain (feat. Young Cassini) \u2014 Neon Harbour (2008)",
+      "Winter Hours (feat. Half Anchors) \u2014 Silver Orchard (1985)",
+      "Hollow Highway \u2014 Silver Orchard (1987)",
+      "Midnight Bones \u2014 Paper Pilots (2015)",
+      "Crimson Signal (feat. Deep Rivers 7) \u2014 Deep Circuit (1988)",
+      "Golden Hours \u2014 Gold Rivers (2012)",
+      "Barefoot Static \u2014 Young Circuit (1991)",
+      "Wildflower Heartbeat \u2014 Half Mothers (1992)",
+      "Chrome Machine \u2014 Velvet Cassini (1999)",
+      "Barefoot Machine (feat. Slow Cinema) \u2014 Young Circuit (1992)",
+      "Electric Machine (feat. The Kites) \u2014 Neon Harbour (2007)",
+      "Winter Kingdom \u2014 Blue Orchard (2019)",
+      "Amber Weather \u2014 Gold Rivers (2010)"
+    ],
+    "judge_score": 3,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p03",
+    "request": "instrumental lo-fi for deep work, nothing with vocals",
+    "tracks": [
+      "Wildflower Machine \u2014 Neon Mothers 2 (2014)",
+      "Amber Weather (feat. Velvet Anchors) \u2014 Paper Pilots (1994)",
+      "Broken Mirage \u2014 Neon Mothers 2 (2019)",
+      "Marigold Bones (feat. Wild Circuit 7) \u2014 Gold Cinema (1976)",
+      "Sunday Mornings \u2014 Gold Cinema (1972)",
+      "Neon Signal \u2014 Paper Pilots (1994)",
+      "Glass Hours \u2014 Little Monsoon (2025)",
+      "Golden Machine \u2014 Young Pilots (1979)",
+      "Sunday Machine \u2014 Young Pilots (1978)",
+      "Midnight Dreams \u2014 Neon Static 2 (2010)",
+      "Crimson Letters (feat. Paper Anchors) \u2014 Neon Static 2 (2011)",
+      "Monsoon Weather (feat. Neon Kites) \u2014 Deep Monsoon 2 (2021)",
+      "Velvet Cassette (feat. Deep Delta) \u2014 Little Monsoon (2025)",
+      "Glass Ocean \u2014 Wild Kites (1993)",
+      "Glass Kingdom \u2014 Half Orchard (1988)"
+    ],
+    "judge_score": 2,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p04",
+    "request": "90s acoustic folk, deep cuts only",
+    "tracks": [
+      "Sunday Static (feat. Neon Choir) \u2014 Blue Circuit (1990)",
+      "Monsoon Mornings \u2014 Blue Circuit (1990)",
+      "Neon Cassette \u2014 Silver Choir (1994)",
+      "Golden Ocean \u2014 The Kites (1993)",
+      "Quiet Rain \u2014 Silver Choir (1997)",
+      "Static Hours \u2014 Paper Delta (1999)",
+      "Saltwater Bones \u2014 Deep Tigers (1997)",
+      "Paper Weather \u2014 Deep Tigers (1996)",
+      "Copper Letters \u2014 The Kites (1990)",
+      "Static Cassette \u2014 Silver Bloom (1990)",
+      "Static Static (feat. Velvet Circuit 6) \u2014 Paper Delta (1999)",
+      "Neon Mirage \u2014 Night Orchard (1990)",
+      "Marigold Mornings \u2014 Young Mothers 4 (1992)",
+      "Barefoot Mirage (feat. Little Choir 7) \u2014 Neon Kites (1995)",
+      "Amber Smoke \u2014 Paper Pilots 4 (1991)"
+    ],
+    "judge_score": 2,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p05",
+    "request": "disco funk for a dinner party",
+    "tracks": [
+      "Barefoot Machine \u2014 Neon Cinema (2010)",
+      "Saltwater Highway \u2014 Neon Cinema (2010)",
+      "Quiet Mornings \u2014 The Anchors (1980)",
+      "Static Ghost (feat. Gold Orchard 8) \u2014 Half Cassini (1996)",
+      "Hollow Orbit \u2014 Paper Delta 5 (2009)",
+      "Velvet Radio \u2014 The Anchors (1980)",
+      "Wildflower Cassette \u2014 Half Cassini (1992)",
+      "Saltwater Mornings \u2014 Paper Delta 5 (2012)",
+      "Static Smoke \u2014 Deep Cassini (2010)",
+      "Neon Radio \u2014 Gold Anchors (1999)",
+      "Monsoon Letters \u2014 Wild Pilots (1997)",
+      "Neon Radio (feat. Velvet Choir 6) \u2014 Deep Anchors (2023)",
+      "Broken Dreams \u2014 Gold Anchors (1997)",
+      "Lantern Letters \u2014 Young Bloom 6 (1985)",
+      "Winter Lights \u2014 Paper Orchard (2008)"
+    ],
+    "judge_score": 2,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p06",
+    "request": "something to wind down to after a long shift, nothing above 90 bpm",
+    "tracks": [
+      "Crimson Kingdom \u2014 Young Atlas (2008)",
+      "Midnight Kingdom \u2014 Paper Circuit (2020)",
+      "Crimson Hours \u2014 Rust Circuit (1991)",
+      "Golden Fever \u2014 Neon Anchors (1988)",
+      "Electric Heartbeat \u2014 Half Cinema (1989)",
+      "Saltwater Rain \u2014 Deep Mothers (1996)",
+      "Winter Machine (feat. Neon Harbour) \u2014 Gold Harbour (2009)",
+      "Saltwater Kingdom (feat. Blue Anchors) \u2014 Rust Circuit (1991)",
+      "Paper Weather (feat. Deep Bloom) \u2014 Silver Mothers (1999)",
+      "Glass Weather \u2014 Gold Cinema (2002)",
+      "Neon Fever \u2014 Wild Bloom (1997)",
+      "Sunday Dreams \u2014 Gold Cinema (2007)",
+      "Sunday Smoke \u2014 Blue Delta (2011)",
+      "Amber Smoke \u2014 Blue Delta (2018)",
+      "Barefoot Radio \u2014 Wild Kites (1995)"
+    ],
+    "judge_score": 5,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p07",
+    "request": "aggressive metalcore, I want to be furious",
+    "tracks": [
+      "Marigold Rain \u2014 Slow Delta (2003)",
+      "Marigold Fever \u2014 Slow Delta (2007)",
+      "Neon Static \u2014 Paper Orchard (2003)",
+      "Electric Ocean \u2014 Little Kites (2023)",
+      "Crimson Static \u2014 Velvet Cinema (2012)",
+      "Sunday Radio (feat. Little Kites 8) \u2014 Paper Pilots 3 (2025)",
+      "Electric Letters \u2014 Velvet Cinema (2008)",
+      "Chrome Kingdom \u2014 Silver Static (2005)",
+      "Barefoot Mirage \u2014 Paper Pilots 3 (2025)",
+      "Lantern Dreams \u2014 Paper Orchard (1996)",
+      "Saltwater Mornings \u2014 Rust Pilots (1993)",
+      "Golden Radio (feat. Blue Tigers) \u2014 Paper Choir (1989)",
+      "Marigold Static \u2014 Silver Static (2010)",
+      "Electric Mornings \u2014 Gold Cassini (2004)",
+      "Broken Mirage \u2014 Young Choir (1982)"
+    ],
+    "judge_score": 5,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p08",
+    "request": "early 2000s bollywood pop for a road trip",
+    "tracks": [
+      "Crimson Signal \u2014 Velvet Orchard 3 (2009)",
+      "Sunday Static \u2014 Little Mothers (2004)",
+      "Neon Fever \u2014 Rust Pilots (2007)",
+      "Paper Lights \u2014 Little Mothers (2007)",
+      "Hollow Fever \u2014 Half Orchard (2009)",
+      "Broken Fever \u2014 Velvet Orchard 3 (2007)",
+      "Copper Static \u2014 The Foxes (2006)",
+      "Feral Static \u2014 Rust Pilots (2007)",
+      "Golden Kingdom \u2014 Half Orchard (2008)",
+      "Crimson Machine \u2014 Half Cassini (2009)",
+      "Sunday Hours \u2014 Half Cassini (2009)",
+      "Lantern Static \u2014 Rust Cinema (2001)",
+      "Crimson Silence \u2014 Rust Cinema (2000)",
+      "Electric Radio \u2014 Paper Rivers (2006)",
+      "Broken Machine \u2014 Night Static (2000)"
+    ],
+    "judge_score": 3,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p09",
+    "request": "ambient drones for sleeping, absolutely no percussion",
+    "tracks": [
+      "Amber Static \u2014 Blue Delta (2013)",
+      "Saltwater Machine \u2014 Blue Delta (2011)",
+      "Chrome Ghost \u2014 Gold Tigers (2003)",
+      "Saltwater Highway \u2014 Young Foxes (2012)",
+      "Hollow Ocean \u2014 Paper Rivers (2020)",
+      "Velvet Lights \u2014 Paper Rivers (2019)",
+      "Neon Runaway \u2014 Gold Circuit (2015)",
+      "Sunday Dreams \u2014 Gold Cinema (2007)",
+      "Glass Silence \u2014 Young Foxes (2012)",
+      "Marigold Lights \u2014 Rust Cassini (1979)",
+      "Broken Runaway \u2014 Gold Atlas (2014)",
+      "Marigold Radio \u2014 Gold Circuit (2016)",
+      "Feral Weather \u2014 Slow Cassini (2017)",
+      "Velvet Static \u2014 Gold Cinema (2002)",
+      "Golden Kingdom \u2014 Little Anchors (1980)"
+    ],
+    "judge_score": 2,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p10",
+    "request": "shoegaze but the sad kind, not the dreamy kind",
+    "tracks": [
+      "Wildflower Lights \u2014 Rust Circuit (1991)",
+      "Electric Smoke \u2014 Rust Circuit (1986)",
+      "Crimson Machine \u2014 Night Pilots (1989)",
+      "Velvet Bones \u2014 Velvet Circuit (2008)",
+      "Velvet Runaway \u2014 Velvet Circuit (2002)",
+      "Feral Heartbeat \u2014 Rust Static (2012)",
+      "Velvet Radio \u2014 Rust Static (2015)",
+      "Copper Fever \u2014 Silver Pilots (1999)",
+      "Wildflower Fever \u2014 Night Pilots (1988)",
+      "Saltwater Cassette \u2014 The Bloom 5 (1975)",
+      "Midnight Signal \u2014 Young Cinema (2009)",
+      "Static Heartbeat \u2014 Blue Foxes (1995)",
+      "Broken Radio \u2014 Young Anchors (1977)",
+      "Static Machine \u2014 Gold Mothers (2005)",
+      "Quiet Runaway \u2014 Night Foxes (2019)"
+    ],
+    "judge_score": 3,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p11",
+    "request": "upbeat afrobeats for a summer barbecue",
+    "tracks": [
+      "Velvet Runaway (feat. Deep Monsoon) \u2014 Wild Rivers (1990)",
+      "Copper Bones \u2014 Wild Rivers (1990)",
+      "Midnight Signal \u2014 Neon Pilots (2022)",
+      "Static Highway \u2014 Slow Orchard (2003)",
+      "Wildflower Bones \u2014 Neon Pilots (2023)",
+      "Sunday Rain (feat. Neon Kites) \u2014 Silver Rivers (1987)",
+      "Midnight Mornings \u2014 Deep Harbour (2011)",
+      "Golden Lights \u2014 Slow Orchard (1998)",
+      "Lantern Mirage (feat. Silver Atlas) \u2014 Paper Foxes (1991)",
+      "Amber Radio \u2014 Little Anchors (2003)",
+      "Static Highway (feat. Little Choir) \u2014 Silver Mothers (2010)",
+      "Monsoon Signal \u2014 Deep Harbour (2015)",
+      "Marigold Static (feat. Paper Foxes) \u2014 Silver Mothers (2013)",
+      "Velvet Runaway (feat. Slow Tigers) \u2014 Velvet Harbour (2003)",
+      "Static Letters \u2014 Silver Bloom (1990)"
+    ],
+    "judge_score": 5,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p12",
+    "request": "jazz for reading on a sunday morning",
+    "tracks": [
+      "Wildflower Weather \u2014 Neon Circuit (2023)",
+      "Quiet Highway (feat. Rust Foxes) \u2014 Neon Circuit (2021)",
+      "Midnight Runaway \u2014 Neon Cassini 3 (2025)",
+      "Neon Highway \u2014 Half Pilots (2003)",
+      "Copper Ghost \u2014 Deep Bloom (2016)",
+      "Paper Static \u2014 Deep Bloom (2016)",
+      "Saltwater Fever \u2014 Gold Tigers (1990)",
+      "Barefoot Mirage (feat. Little Delta) \u2014 Gold Tigers (1989)",
+      "Broken Kingdom (feat. Paper Circuit) \u2014 Half Choir (2012)",
+      "Sunday Dreams \u2014 Gold Cinema (2007)",
+      "Sunday Smoke \u2014 Blue Delta (2011)",
+      "Barefoot Ghost \u2014 The Delta (2007)",
+      "Velvet Static \u2014 Gold Cinema (2002)",
+      "Crimson Signal \u2014 Little Monsoon (1983)",
+      "Wildflower Orbit \u2014 Neon Cassini 3 (2025)"
+    ],
+    "judge_score": 5,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p13",
+    "request": "techno that starts slow and gets brutal",
+    "tracks": [
+      "Crimson Kingdom \u2014 Young Atlas (2008)",
+      "Wildflower Letters \u2014 Silver Bloom (2015)",
+      "Hollow Smoke \u2014 Night Pilots (2009)",
+      "Chrome Ghost \u2014 Night Pilots (2011)",
+      "Sunday Weather \u2014 Night Harbour (2011)",
+      "Marigold Silence (feat. Slow Harbour) \u2014 The Mothers (1999)",
+      "Monsoon Mornings \u2014 Slow Foxes (2013)",
+      "Saltwater Lights \u2014 Silver Harbour 6 (1982)",
+      "Winter Mirage \u2014 Neon Rivers (1996)",
+      "Feral Highway \u2014 Slow Foxes (2011)",
+      "Amber Radio \u2014 Neon Rivers (1999)",
+      "Crimson Mirage \u2014 Rust Atlas 8 (2022)",
+      "Marigold Dreams \u2014 Silver Atlas (2007)",
+      "Marigold Bones \u2014 Blue Choir (2005)",
+      "Winter Ghost \u2014 Young Atlas (2006)"
+    ],
+    "judge_score": 2,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p14",
+    "request": "classical piano, solo, nothing orchestral",
+    "tracks": [
+      "Barefoot Radio \u2014 Wild Kites (1995)",
+      "Glass Mornings \u2014 Deep Kites 8 (1991)",
+      "Amber Machine \u2014 Deep Kites 8 (1992)",
+      "Wildflower Runaway \u2014 Wild Kites (1992)",
+      "Midnight Mirage \u2014 Slow Orchard (1987)",
+      "Monsoon Mirage \u2014 Young Kites (1996)",
+      "Amber Ghost (feat. Young Atlas) \u2014 Young Kites (1995)",
+      "Barefoot Dreams (feat. Wild Cassini) \u2014 Neon Bloom (2003)",
+      "Lantern Bones \u2014 Night Circuit (2001)",
+      "Paper Static \u2014 Night Circuit (2003)",
+      "Midnight Radio (feat. The Tigers) \u2014 Deep Circuit (2025)",
+      "Paper Silence \u2014 Silver Monsoon (2003)",
+      "Glass Cassette \u2014 Night Atlas (2010)",
+      "Midnight Fever \u2014 Silver Monsoon (2006)",
+      "Midnight Hours (feat. Little Circuit 2) \u2014 Slow Mothers (2002)"
+    ],
+    "judge_score": 4,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p15",
+    "request": "r&b soul from the 70s and 80s",
+    "tracks": [
+      "Wildflower Weather \u2014 Night Tigers (1979)",
+      "Wildflower Kingdom \u2014 Blue Bloom 5 (1977)",
+      "Barefoot Mornings \u2014 The Cinema (1979)",
+      "Golden Mirage \u2014 Night Cinema (1977)",
+      "Marigold Lights \u2014 Rust Cassini (1979)",
+      "Crimson Orbit \u2014 Night Tigers (1979)",
+      "Saltwater Highway \u2014 The Cinema (1979)",
+      "Sunday Mornings \u2014 Gold Cinema (1972)",
+      "Paper Mirage \u2014 Velvet Pilots (1978)",
+      "Marigold Bones (feat. Wild Circuit 7) \u2014 Gold Cinema (1976)",
+      "Golden Radio \u2014 Blue Bloom 5 (1974)",
+      "Midnight Weather \u2014 Deep Cassini (1978)",
+      "Golden Orbit \u2014 Velvet Harbour (1974)",
+      "Winter Smoke \u2014 Young Pilots (1979)",
+      "Golden Machine \u2014 Young Pilots (1979)"
+    ],
+    "judge_score": 4,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p16",
+    "request": "drum and bass for a late-night coding session",
+    "tracks": [
+      "Midnight Fever \u2014 Neon Tigers (2002)",
+      "Neon Heartbeat (feat. Blue Orchard) \u2014 Rust Choir (2012)",
+      "Winter Signal \u2014 Neon Tigers (1996)",
+      "Glass Ghost \u2014 Little Circuit 8 (2015)",
+      "Winter Letters \u2014 Little Circuit 8 (2017)",
+      "Broken Dreams (feat. Neon Atlas) \u2014 Blue Pilots 8 (2012)",
+      "Static Rain \u2014 Silver Kites (2010)",
+      "Winter Rain \u2014 Gold Choir (1998)",
+      "Barefoot Smoke \u2014 Paper Circuit (1991)",
+      "Feral Bones \u2014 Silver Kites (2004)",
+      "Broken Silence (feat. Blue Anchors) \u2014 Paper Circuit (1992)",
+      "Marigold Mornings \u2014 Velvet Harbour (1983)",
+      "Glass Dreams \u2014 Velvet Anchors (2016)",
+      "Quiet Static \u2014 Velvet Anchors (2010)",
+      "Electric Weather \u2014 Velvet Harbour (1984)"
+    ],
+    "judge_score": 2,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p17",
+    "request": "reggaeton for a house party, danceable only",
+    "tracks": [
+      "Winter Machine (feat. Neon Harbour) \u2014 Gold Harbour (2009)",
+      "Copper Highway \u2014 Gold Harbour (2010)",
+      "Crimson Highway \u2014 Slow Atlas (2015)",
+      "Golden Static (feat. Blue Circuit) \u2014 Neon Cinema (1985)",
+      "Sunday Cassette (feat. Young Choir) \u2014 Neon Cinema 2 (2008)",
+      "Wildflower Signal \u2014 Slow Atlas (2015)",
+      "Hollow Silence \u2014 Slow Orchard (2014)",
+      "Hollow Mornings \u2014 Gold Orchard (1994)",
+      "Static Weather \u2014 Neon Cinema 2 (2009)",
+      "Neon Highway \u2014 Slow Orchard (2013)",
+      "Feral Smoke \u2014 Velvet Bloom (2011)",
+      "Feral Letters \u2014 Deep Atlas (2020)",
+      "Saltwater Bones \u2014 Velvet Foxes (1990)",
+      "Crimson Dreams \u2014 Little Cinema (2018)",
+      "Lantern Hours \u2014 Slow Choir (2021)"
+    ],
+    "judge_score": 2,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p18",
+    "request": "heartbreak songs, slow, 2010s",
+    "tracks": [
+      "Copper Highway \u2014 Gold Harbour (2010)",
+      "Hollow Silence \u2014 Gold Harbour (2012)",
+      "Velvet Radio \u2014 Rust Static (2015)",
+      "Crimson Highway \u2014 Slow Atlas (2015)",
+      "Feral Heartbeat \u2014 Rust Static (2012)",
+      "Broken Signal (feat. Gold Cassini 2) \u2014 Half Monsoon (2019)",
+      "Neon Highway \u2014 Slow Orchard (2013)",
+      "Electric Letters \u2014 Slow Rivers (2019)",
+      "Neon Bones (feat. Half Harbour) \u2014 Slow Rivers (2015)",
+      "Neon Smoke \u2014 Slow Orchard (2014)",
+      "Wildflower Letters \u2014 Silver Bloom (2015)",
+      "Wildflower Signal \u2014 Slow Atlas (2015)",
+      "Quiet Runaway \u2014 Night Foxes (2019)",
+      "Chrome Ocean \u2014 Deep Mothers (2016)",
+      "Velvet Lights \u2014 Paper Rivers (2019)"
+    ],
+    "judge_score": 3,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p19",
+    "request": "synthwave for a night drive, steady energy throughout",
+    "tracks": [
+      "Neon Fever \u2014 Wild Bloom (1997)",
+      "Copper Weather \u2014 Wild Bloom (1992)",
+      "Monsoon Weather (feat. Neon Kites) \u2014 Deep Monsoon 2 (2021)",
+      "Glass Fever \u2014 Deep Monsoon 2 (2022)",
+      "Velvet Letters \u2014 Rust Foxes (2013)",
+      "Marigold Machine \u2014 Wild Cinema 8 (1993)",
+      "Midnight Radio \u2014 Neon Cinema (2010)",
+      "Midnight Lights \u2014 Wild Cinema 8 (1993)",
+      "Wildflower Signal \u2014 Rust Foxes (2010)",
+      "Electric Ghost \u2014 The Kites (1990)",
+      "Midnight Ghost \u2014 Neon Cinema (2006)",
+      "Barefoot Lights \u2014 The Rivers (1997)",
+      "Quiet Orbit \u2014 The Cassini (2004)",
+      "Saltwater Heartbeat \u2014 Night Kites (2023)",
+      "Electric Highway (feat. Slow Anchors) \u2014 The Delta (1996)"
+    ],
+    "judge_score": 5,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p20",
+    "request": "country but modern, nothing before 2015",
+    "tracks": [
+      "Broken Signal (feat. Gold Cassini 2) \u2014 Half Monsoon (2019)",
+      "Electric Letters \u2014 Slow Rivers (2019)",
+      "Crimson Ghost \u2014 Half Monsoon (2018)",
+      "Neon Bones (feat. Half Harbour) \u2014 Slow Rivers (2015)",
+      "Hollow Rain \u2014 Paper Choir 6 (2015)",
+      "Electric Silence \u2014 Young Monsoon (2017)",
+      "Velvet Mirage \u2014 Young Monsoon (2015)",
+      "Lantern Mornings \u2014 Little Bloom (2019)",
+      "Paper Highway \u2014 Paper Choir 6 (2017)",
+      "Lantern Hours \u2014 Young Foxes (2016)",
+      "Paper Signal \u2014 Wild Mothers (2019)",
+      "Monsoon Machine \u2014 Young Foxes (2015)",
+      "Monsoon Letters \u2014 Night Static (2018)",
+      "Amber Smoke \u2014 Blue Delta (2018)",
+      "Broken Signal (feat. Wild Cinema) \u2014 Wild Mothers (2015)"
+    ],
+    "judge_score": 3,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p21",
+    "request": "gospel for sunday morning, joyful",
+    "tracks": [
+      "Barefoot Machine \u2014 Night Kites (2006)",
+      "Chrome Highway \u2014 Night Kites (2002)",
+      "Velvet Bones \u2014 Gold Foxes (2021)",
+      "Golden Bones \u2014 Blue Orchard (2013)",
+      "Golden Lights \u2014 Gold Foxes (2025)",
+      "Golden Heartbeat \u2014 Little Monsoon (1995)",
+      "Static Cassette (feat. Wild Kites) \u2014 Deep Delta (2012)",
+      "Copper Highway \u2014 Little Monsoon (1995)",
+      "Sunday Mirage \u2014 Blue Pilots (2005)",
+      "Broken Rain \u2014 Blue Cassini (2000)",
+      "Winter Dreams (feat. Blue Anchors) \u2014 Silver Pilots (2025)",
+      "Hollow Bones (feat. Night Foxes) \u2014 Slow Choir (1993)",
+      "Glass Signal \u2014 Rust Delta (1991)",
+      "Quiet Orbit \u2014 Little Static (1990)",
+      "Neon Static \u2014 The Atlas (2005)"
+    ],
+    "judge_score": 4,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p22",
+    "request": "psytrance for a long run, 140 bpm or faster",
+    "tracks": [
+      "Winter Ocean (feat. Paper Circuit) \u2014 Neon Anchors (1991)",
+      "Golden Fever \u2014 Neon Anchors (1988)",
+      "Midnight Kingdom \u2014 Paper Circuit (2020)",
+      "Electric Rain (feat. Neon Kites) \u2014 Wild Bloom 6 (1993)",
+      "Amber Weather \u2014 The Harbour (2009)",
+      "Quiet Orbit (feat. Slow Rivers) \u2014 Paper Circuit (2017)",
+      "Neon Kingdom \u2014 Wild Bloom 6 (1993)",
+      "Saltwater Static \u2014 The Harbour (2006)",
+      "Sunday Dreams \u2014 Gold Cinema (2007)",
+      "Lantern Orbit \u2014 Neon Pilots (2025)",
+      "Electric Signal \u2014 Little Monsoon (2009)",
+      "Chrome Runaway (feat. Silver Foxes) \u2014 Neon Pilots (2021)",
+      "Electric Ocean \u2014 Gold Cinema (2004)",
+      "Quiet Ocean \u2014 Deep Circuit (1982)",
+      "Glass Lights \u2014 Slow Harbour (1981)"
+    ],
+    "judge_score": 5,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p23",
+    "request": "bedroom pop, obscure stuff nobody knows",
+    "tracks": [
+      "Sunday Rain \u2014 Blue Cassini (2013)",
+      "Paper Runaway \u2014 Blue Cassini (2015)",
+      "Golden Hours \u2014 Neon Bloom (2011)",
+      "Broken Runaway (feat. Deep Monsoon) \u2014 Neon Bloom (2011)",
+      "Electric Silence \u2014 Little Choir 7 (1999)",
+      "Barefoot Mornings \u2014 The Cinema (1979)",
+      "Crimson Orbit (feat. Paper Delta) \u2014 Deep Atlas 5 (1983)",
+      "Neon Letters \u2014 The Cinema (1983)",
+      "Copper Dreams \u2014 Deep Atlas 5 (1989)",
+      "Golden Runaway \u2014 Wild Anchors (2012)",
+      "Paper Letters \u2014 Blue Foxes 2 (1991)",
+      "Marigold Fever \u2014 Rust Pilots (1998)",
+      "Hollow Fever \u2014 Blue Foxes 2 (1990)",
+      "Glass Radio \u2014 Little Harbour 5 (2025)",
+      "Electric Smoke \u2014 Wild Anchors (2015)"
+    ],
+    "judge_score": 5,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p24",
+    "request": "carnatic fusion, instrumental, calm",
+    "tracks": [
+      "Lantern Orbit \u2014 Gold Static (1985)",
+      "Quiet Mornings \u2014 Night Anchors (1994)",
+      "Barefoot Machine (feat. Slow Foxes) \u2014 Rust Anchors (2015)",
+      "Neon Ocean \u2014 Blue Tigers 3 (2008)",
+      "Crimson Lights \u2014 Slow Tigers (1993)",
+      "Velvet Mornings \u2014 Velvet Anchors (1999)",
+      "Hollow Radio \u2014 Rust Anchors (2014)",
+      "Golden Bones \u2014 Rust Orchard (2013)",
+      "Marigold Mirage \u2014 Blue Tigers 3 (2008)",
+      "Neon Highway \u2014 Little Delta (2007)",
+      "Wildflower Bones \u2014 Rust Orchard (2015)",
+      "Saltwater Fever (feat. Rust Cinema) \u2014 Slow Rivers (2004)",
+      "Neon Kingdom \u2014 Deep Foxes (2013)",
+      "Feral Letters \u2014 Wild Atlas (1978)",
+      "Hollow Signal \u2014 Night Cinema (1980)"
+    ],
+    "judge_score": 3,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  },
+  {
+    "id": "p25",
+    "request": "garage rock from the 2000s revival, loud and short",
+    "tracks": [
+      "Static Orbit (feat. Gold Atlas) \u2014 Silver Mothers (2003)",
+      "Electric Heartbeat \u2014 Silver Mothers (2001)",
+      "Crimson Cassette \u2014 Gold Cassini (2001)",
+      "Quiet Letters \u2014 Gold Cassini (2002)",
+      "Midnight Kingdom \u2014 Neon Tigers (2004)",
+      "Glass Ghost \u2014 Neon Tigers (2008)",
+      "Neon Bones \u2014 Little Monsoon (2002)",
+      "Crimson Dreams \u2014 Little Cassini (2009)",
+      "Feral Letters \u2014 Little Monsoon (2004)",
+      "Saltwater Ghost \u2014 Slow Mothers (2006)",
+      "Electric Ocean \u2014 Gold Cinema (2004)",
+      "Broken Weather \u2014 Little Cassini (2009)",
+      "Feral Heartbeat \u2014 Velvet Static (2009)",
+      "Hollow Mirage \u2014 Gold Cinema (2007)",
+      "Monsoon Bones \u2014 Wild Choir (2006)"
+    ],
+    "judge_score": 3,
+    "judge_reasons": [
+      "stub grade \u2014 not model output"
+    ]
+  }
+]

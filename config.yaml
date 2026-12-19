@@ -1,0 +1,68 @@
+# AUX configuration. Every experiment knob lives here so a result is reproducible
+# from (this file + git sha + seed). Edit, don't pass flags.
+
+seed: 20260810
+
+data:
+  # "synthetic" = fast, runs anywhere, NUMBERS ARE NOT CV-ELIGIBLE.
+  # "mpd"       = the real Million Playlist Dataset. See docs/RUNBOOK.md.
+  source: mpd
+  raw_dir: data/raw
+  processed_dir: data/processed
+  n_playlists: 100000        # cap on MPD playlists (100 slice files)
+  min_track_count: 5         # drop tracks appearing in fewer playlists
+  min_playlist_len: 5
+  max_playlist_len: 250
+  audio_features_csv: ""     # optional Kaggle "spotify tracks + audio features" csv
+  synth_playlists: 30000
+  synth_tracks: 40000
+  synth_artists: 4000
+
+split:
+  seed: 20260810
+  n_test_playlists: 5000
+  n_val_playlists: 1000
+  min_len_for_test: 15
+  holdout_frac: 0.3
+  max_holdout: 20
+  min_seed: 3
+
+item_item:
+  top_k_neighbours: 200
+  shrinkage: 20.0
+  popularity_damping: 0.5    # 0.5 == cosine on binary item vectors
+  block_size: 1200           # MEMORY KNOB: lower this if fit OOMs on full MPD
+
+als:
+  backend: implicit          # "implicit" (fast) or "numpy" (reference impl)
+  factors: 96
+  regularization: 0.05
+  alpha: 40.0                # confidence scaling, c = 1 + alpha * r
+  iterations: 18
+  num_threads: 0
+
+content:
+  svd_components: 128
+  min_df: 2
+  max_features: 200000
+
+hybrid:
+  w_als: 1.0
+  w_item_item: 0.6
+  w_bm25: 0.35
+  w_popularity: 0.1
+  candidate_pool: 1500
+
+evaluation:
+  primary_k: 50
+  report_dir: results
+
+llm:
+  provider: openai
+  model: gpt-5.6-luna
+  max_tokens: 1024
+  temperature: 0.0
+  price_in_per_mtok: 0.20     # update to your account's current rates
+  price_out_per_mtok: 1.20
+  trace_path: results/llm_trace.jsonl
+  offline_stub: false        # forced true automatically when no API key is set

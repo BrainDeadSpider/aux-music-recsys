@@ -1,0 +1,16 @@
+{
+  "protocol": "leave-last-N, strong generalisation (test playlists absent from train)",
+  "n_train_playlists": 92035,
+  "n_test_playlists": 5000,
+  "n_val_playlists": 1000,
+  "n_tracks": 132079,
+  "train_interactions": 5358538,
+  "mean_seed_len": 53.0782,
+  "mean_target_len": 14.3792,
+  "reachable_ceiling": 1.0,
+  "reachable_ceiling_note": "share of ground-truth tracks that occur at least once in the training matrix; no collaborative model can exceed this, so Recall@K is reported against it, not against 1.0",
+  "seed_tracks_seen_in_train": 1.0,
+  "holdout_frac": 0.3,
+  "max_holdout": 20,
+  "seed": 20260810
+}

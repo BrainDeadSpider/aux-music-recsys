@@ -1,0 +1,206 @@
+{
+  "audio_enrichment": {
+    "n_tracks": 132079,
+    "matched_exact_id": 14650,
+    "matched_name_artist": 14521,
+    "total_real_matched": 29171,
+    "real_match_rate": 0.2209,
+    "imputed_tracks": 102908,
+    "reference_datasets": [
+      "ConquestAce/spotify-songs:kaggle_1.csv",
+      "ConquestAce/spotify-songs:spotify_songs.csv"
+    ],
+    "reference_unique_tracks": 1211845,
+    "imputation_5fold_cv": {
+      "danceability": {
+        "cv_r2": 0.4392,
+        "cv_mae": 0.1019,
+        "n_train": 29171
+      },
+      "energy": {
+        "cv_r2": 0.5271,
+        "cv_mae": 0.1309,
+        "n_train": 29171
+      },
+      "valence": {
+        "cv_r2": 0.3511,
+        "cv_mae": 0.164,
+        "n_train": 29171
+      },
+      "acousticness": {
+        "cv_r2": 0.5037,
+        "cv_mae": 0.169,
+        "n_train": 29171
+      },
+      "instrumentalness": {
+        "cv_r2": 0.4802,
+        "cv_mae": 0.101,
+        "n_train": 29171
+      },
+      "speechiness": {
+        "cv_r2": 0.4103,
+        "cv_mae": 0.0423,
+        "n_train": 29171
+      },
+      "tempo": {
+        "cv_r2": 0.0344,
+        "cv_mae": 22.943,
+        "n_train": 29171
+      },
+      "loudness": {
+        "cv_r2": 0.5551,
+        "cv_mae": 2.0773,
+        "n_train": 29171
+      },
+      "year": {
+        "cv_r2": 0.5672,
+        "cv_mae": 5.6371,
+        "n_train": 29170
+      }
+    },
+    "leakage_guard": "TF-IDF documents built strictly over split.train_rows playlist titles only."
+  },
+  "models": {
+    "two-tower (ID+artist)": {
+      "recall@10": 0.0608,
+      "recall@50": 0.1747,
+      "recall@50_ci": [
+        0.1695,
+        0.1801
+      ],
+      "ndcg@50": 0.127,
+      "r_precision": 0.0715,
+      "coverage@50": 0.2465,
+      "novelty@50": 13.964,
+      "artist_diversity@50": 0.6005,
+      "fit_seconds": 244.2,
+      "ms_per_playlist": 2.02,
+      "train_losses": [
+        5.7681,
+        4.5267,
+        4.2417,
+        4.0899,
+        3.9801,
+        3.9013,
+        3.8387,
+        3.7895,
+        3.7484,
+        3.7257,
+        3.7096,
+        3.7079
+      ],
+      "vs_popularity": {
+        "abs_diff": 0.14935646538531988,
+        "rel_lift": 5.904837040279313,
+        "ci_low": 0.14423002648688601,
+        "ci_high": 0.15484441180229302,
+        "p_worse": 0.0,
+        "significant": true
+      },
+      "vs_hybrid": {
+        "abs_diff": 0.000492811242764803,
+        "rel_lift": 0.0028296859906253133,
+        "ci_low": -0.0028023647432074287,
+        "ci_high": 0.0037220988377377686,
+        "p_worse": 0.3895,
+        "significant": false
+      }
+    },
+    "two-tower + audio": {
+      "recall@10": 0.06,
+      "recall@50": 0.1759,
+      "recall@50_ci": [
+        0.1707,
+        0.1813
+      ],
+      "ndcg@50": 0.1268,
+      "r_precision": 0.0707,
+      "coverage@50": 0.2465,
+      "novelty@50": 13.96,
+      "artist_diversity@50": 0.5989,
+      "fit_seconds": 227.1,
+      "ms_per_playlist": 1.94,
+      "train_losses": [
+        5.2588,
+        4.4546,
+        4.2317,
+        4.0914,
+        3.9905,
+        3.9153,
+        3.8562,
+        3.8091,
+        3.7702,
+        3.7493,
+        3.7322,
+        3.7321
+      ],
+      "vs_popularity": {
+        "abs_diff": 0.15057653705857268,
+        "rel_lift": 5.953072812259003,
+        "ci_low": 0.14546490936245987,
+        "ci_high": 0.15597884521032374,
+        "p_worse": 0.0,
+        "significant": true
+      },
+      "vs_hybrid": {
+        "abs_diff": 0.0017128829160175912,
+        "rel_lift": 0.009835248002549394,
+        "ci_low": -0.0017176230015684352,
+        "ci_high": 0.004946898224668347,
+        "p_worse": 0.1505,
+        "significant": false
+      }
+    }
+  },
+  "audio_filter_demo_checks": [
+    {
+      "query": "upbeat 90s rock workout high energy",
+      "n_returned": 10,
+      "mean_energy": 0.861,
+      "year_range": [
+        1990,
+        1999
+      ],
+      "notes": [
+        "hard filters removed 1584/1699 candidates"
+      ],
+      "top3": [
+        "Until It Sleeps \u2014 Metallica (y=1996, e=0.92)",
+        "Somebody Someone \u2014 Korn (y=1999, e=0.71)",
+        "This Love \u2014 Pantera (y=1992, e=0.73)"
+      ]
+    },
+    {
+      "query": "calm acoustic instrumental study music",
+      "n_returned": 10,
+      "mean_energy": 0.205,
+      "year_range": [
+        1997,
+        2014
+      ],
+      "notes": [
+        "hard filters removed 1474/1698 candidates"
+      ],
+      "top3": [
+        "Clocks - Coldplay \u2014 Eklipse (y=2009, e=0.23)",
+        "Pachelbel - Canon , Classical Music to Study \u2014 Calm Music for Studying (y=2003, e=0.27)",
+        "Stairway To Heaven \u2014 Rodrigo y Gabriela (y=2006, e=0.51)"
+      ]
+    },
+    {
+      "query": "chill late night indie acoustic",
+      "n_returned": 10,
+      "mean_energy": 0.513,
+      "year_range": [
+        2005,
+        2016
+      ],
+      "notes": [],
+      "top3": [
+        "Marrow (Late Night Tape Version) \u2014 Ezra Vine (y=2009, e=0.50)",
+        "Bonobo Late Night Tales Continuous Mix \u2014 Late Night Tales (y=2010, e=0.51)",
+        "Runaway \u2014 Late Night Alumni (y=2008, e=0.55)"
+      ]
+    }
+  ]
+}

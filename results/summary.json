@@ -1,0 +1,35 @@
+{
+  "data_source": "mpd",
+  "primary_metric": "recall@50",
+  "n_test_playlists": 5000,
+  "n_train_playlists": 92035,
+  "n_tracks": 132079,
+  "n_train_interactions": 5358538,
+  "reachable_ceiling": 1.0,
+  "baseline": {
+    "name": "popularity",
+    "value": 0.02529391825151113
+  },
+  "best_model": {
+    "name": "hybrid (ALS + item-item + pop)",
+    "value": 0.1741575723940662,
+    "ndcg": 0.12749350392022596,
+    "r_precision": 0.07219956383142141
+  },
+  "lift_vs_popularity": {
+    "abs_diff": 0.14886365414255506,
+    "rel_lift": 5.885353651511131,
+    "ci_low": 0.14382894005796407,
+    "ci_high": 0.15434532292206846,
+    "p_worse": 0.0,
+    "significant": true
+  },
+  "all_models": {
+    "random": 0.0002662382672367192,
+    "popularity": 0.02529391825151113,
+    "artist-popularity": 0.09325891138960798,
+    "item-item CF": 0.1657463536197205,
+    "ALS": 0.1642615257523694,
+    "hybrid (ALS + item-item + pop)": 0.1741575723940662
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "n_tracks": 132079,
+  "matched_exact_id": 14650,
+  "matched_name_artist": 14521,
+  "total_real_matched": 29171,
+  "real_match_rate": 0.2209,
+  "imputed_tracks": 102908,
+  "reference_datasets": [
+    "ConquestAce/spotify-songs:kaggle_1.csv",
+    "ConquestAce/spotify-songs:spotify_songs.csv"
+  ],
+  "reference_unique_tracks": 1211845,
+  "imputation_5fold_cv": {
+    "danceability": {
+      "cv_r2": 0.4392,
+      "cv_mae": 0.1019,
+      "n_train": 29171
+    },
+    "energy": {
+      "cv_r2": 0.5271,
+      "cv_mae": 0.1309,
+      "n_train": 29171
+    },
+    "valence": {
+      "cv_r2": 0.3511,
+      "cv_mae": 0.164,
+      "n_train": 29171
+    },
+    "acousticness": {
+      "cv_r2": 0.5037,
+      "cv_mae": 0.169,
+      "n_train": 29171
+    },
+    "instrumentalness": {
+      "cv_r2": 0.4802,
+      "cv_mae": 0.101,
+      "n_train": 29171
+    },
+    "speechiness": {
+      "cv_r2": 0.4103,
+      "cv_mae": 0.0423,
+      "n_train": 29171
+    },
+    "tempo": {
+      "cv_r2": 0.0344,
+      "cv_mae": 22.943,
+      "n_train": 29171
+    },
+    "loudness": {
+      "cv_r2": 0.5551,
+      "cv_mae": 2.0773,
+      "n_train": 29171
+    },
+    "year": {
+      "cv_r2": 0.5672,
+      "cv_mae": 5.6371,
+      "n_train": 29170
+    }
+  },
+  "leakage_guard": "TF-IDF documents built strictly over split.train_rows playlist titles only."
+}

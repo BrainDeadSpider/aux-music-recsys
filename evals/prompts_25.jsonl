@@ -1,0 +1,25 @@
+{"id":"p01","request":"rainy-evening indie that slowly builds energy","k":15,"probes":["energy_curve=build","low starting energy"]}
+{"id":"p02","request":"high-tempo punjabi hip hop for the gym","k":15,"probes":["high energy","genre match"]}
+{"id":"p03","request":"instrumental lo-fi for deep work, nothing with vocals","k":15,"probes":["instrumental_only=true"]}
+{"id":"p04","request":"90s acoustic folk, deep cuts only","k":15,"probes":["era 1990-1999","novelty=deep_cuts"]}
+{"id":"p05","request":"disco funk for a dinner party","k":15,"probes":["mid energy","genre match"]}
+{"id":"p06","request":"something to wind down to after a long shift, nothing above 90 bpm","k":15,"probes":["energy_curve=wind_down","tempo_max=90"]}
+{"id":"p07","request":"aggressive metalcore, I want to be furious","k":15,"probes":["very high energy","low valence"]}
+{"id":"p08","request":"early 2000s bollywood pop for a road trip","k":15,"probes":["era 2000-2009","genre match"]}
+{"id":"p09","request":"ambient drones for sleeping, absolutely no percussion","k":15,"probes":["very low energy","instrumental"]}
+{"id":"p10","request":"shoegaze but the sad kind, not the dreamy kind","k":15,"probes":["low valence","genre match"]}
+{"id":"p11","request":"upbeat afrobeats for a summer barbecue","k":15,"probes":["high valence","high danceability"]}
+{"id":"p12","request":"jazz for reading on a sunday morning","k":15,"probes":["low energy","genre match"]}
+{"id":"p13","request":"techno that starts slow and gets brutal","k":15,"probes":["energy_curve=build","genre match"]}
+{"id":"p14","request":"classical piano, solo, nothing orchestral","k":15,"probes":["instrumental","low energy"]}
+{"id":"p15","request":"r&b soul from the 70s and 80s","k":15,"probes":["era 1970-1989"]}
+{"id":"p16","request":"drum and bass for a late-night coding session","k":15,"probes":["high tempo","genre match"]}
+{"id":"p17","request":"reggaeton for a house party, danceable only","k":15,"probes":["high danceability"]}
+{"id":"p18","request":"heartbreak songs, slow, 2010s","k":15,"probes":["low valence","era 2010-2019"]}
+{"id":"p19","request":"synthwave for a night drive, steady energy throughout","k":15,"probes":["energy_curve=flat","genre match"]}
+{"id":"p20","request":"country but modern, nothing before 2015","k":15,"probes":["era_start=2015"]}
+{"id":"p21","request":"gospel for sunday morning, joyful","k":15,"probes":["high valence"]}
+{"id":"p22","request":"psytrance for a long run, 140 bpm or faster","k":15,"probes":["tempo_min=140"]}
+{"id":"p23","request":"bedroom pop, obscure stuff nobody knows","k":15,"probes":["novelty=deep_cuts"]}
+{"id":"p24","request":"carnatic fusion, instrumental, calm","k":15,"probes":["instrumental","low energy"]}
+{"id":"p25","request":"garage rock from the 2000s revival, loud and short","k":15,"probes":["era 2000-2009","high energy"]}

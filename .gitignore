@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments & secrets
+.env
+.envrc
+.venv/
+env/
+venv/
+ENV/
+
+# Datasets & large binary artifacts — never commit raw/processed MPD data
+/data/
+*.duckdb
+*.parquet
+*.npz
+results/llm_trace.jsonl
+results_20k/
+
+# Local study/interview notes (kept on disk, excluded from public repo)
+docs/CV_BULLETS.md
+docs/INTERVIEW.md
+docs/PLAYBOOK_A_TO_Z.md
+docs/RUNBOOK.md
+docs/DEMO_SCRIPT.md
+docs/*_Interview_*.pdf

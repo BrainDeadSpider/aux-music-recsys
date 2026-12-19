@@ -1,0 +1,77 @@
+{
+  "started_at": "2026-08-10T23:44:36",
+  "git_sha": "bc1f95e",
+  "seed": 20260810,
+  "python": "3.12.3",
+  "config": {
+    "data": {
+      "source": "mpd",
+      "raw_dir": "data/raw",
+      "processed_dir": "data/processed",
+      "n_playlists": 100000,
+      "min_track_count": 5,
+      "min_playlist_len": 5,
+      "max_playlist_len": 250,
+      "audio_features_csv": "",
+      "synth_playlists": 30000,
+      "synth_tracks": 40000,
+      "synth_artists": 4000
+    },
+    "split": {
+      "seed": 20260810,
+      "n_test_playlists": 5000,
+      "n_val_playlists": 1000,
+      "min_len_for_test": 15,
+      "holdout_frac": 0.3,
+      "max_holdout": 20,
+      "min_seed": 3
+    },
+    "item_item": {
+      "top_k_neighbours": 200,
+      "shrinkage": 20.0,
+      "popularity_damping": 0.5,
+      "block_size": 1200
+    },
+    "als": {
+      "backend": "implicit",
+      "factors": 96,
+      "regularization": 0.05,
+      "alpha": 40.0,
+      "iterations": 18,
+      "use_native": true,
+      "num_threads": 0
+    },
+    "content": {
+      "svd_components": 128,
+      "min_df": 2,
+      "max_features": 200000
+    },
+    "hybrid": {
+      "w_als": 1.0,
+      "w_item_item": 0.6,
+      "w_bm25": 0.35,
+      "w_popularity": 0.1,
+      "candidate_pool": 1500
+    },
+    "evaluation": {
+      "k_values": [
+        10,
+        50,
+        100
+      ],
+      "primary_k": 50,
+      "report_dir": "results"
+    },
+    "llm": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "price_in_per_mtok": 3.0,
+      "price_out_per_mtok": 15.0,
+      "trace_path": "results/llm_trace.jsonl",
+      "offline_stub": false
+    },
+    "seed": 20260810
+  }
+}

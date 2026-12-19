@@ -1,0 +1,6 @@
+{
+  "calibrated": false,
+  "n_paired": 0,
+  "n_judged": 25,
+  "message": "Not enough human grades to calibrate. The judge's scores are therefore UNREPORTABLE \u2014 an uncalibrated LLM judge measures the judge, not the system. Fill in evals/human_grades.csv (prompt_id, human_score 1-5) and re-run: `python -m auxrec.cli judge --calibrate`."
+}
